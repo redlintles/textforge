@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+TextForge is now licensed under **MIT OR Apache-2.0**, at your option, instead
+of GPL-3.0. The package ships `LICENSE-MIT` and `LICENSE-APACHE`.
+
 Version 0.4.0, not yet published: robustness and diagnostics. `tryi` lets a
 pipeline go on after an instruction that fails, and every error now says what
 happened, where and with which values. It also contains the fixes of the
